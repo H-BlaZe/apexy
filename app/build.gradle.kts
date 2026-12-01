@@ -109,7 +109,7 @@ dependencies {
     implementation("com.google.zxing:core:3.5.3")
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.json:json:20240303")
-    "fullImplementation"("com.google.mediapipe:tasks-vision:0.10.20") {
+    "fullImplementation"("com.google.mediapipe:tasks-vision:1.2.3") {
         // MediaPipe leaks the AutoValue annotation processor onto the runtime classpath.
         exclude(group = "com.google.auto.value", module = "auto-value")
     }
